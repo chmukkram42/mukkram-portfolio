@@ -1,0 +1,41 @@
+.contact-box{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(28px,5vw,80px)}
+.contact-art{position:relative;display:grid;place-items:center;min-width:0;min-height:440px;isolation:isolate;pointer-events:none}
+.contact-art img{position:relative;z-index:2;display:block;width:min(110%,580px);max-width:none;height:auto;object-fit:contain;filter:drop-shadow(0 24px 36px #110c2a99);animation:contact-float 7s ease-in-out infinite}
+.contact-halo{position:absolute;width:75%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#a285ed45 0%,#7458c11c 45%,transparent 72%);filter:blur(18px);animation:contact-breathe 7s ease-in-out infinite}
+.contact-orbit{position:absolute;width:78%;height:54%;border:1px solid #c5b5ff35;border-radius:50%;transform:rotate(-18deg);z-index:1}
+.contact-orbit-two{width:90%;height:63%;border-color:#c4b7ff1c;transform:rotate(24deg)}
+.contact-spark{position:absolute;color:#d4c4ff;z-index:3;animation:contact-sparkle 4s ease-in-out infinite}
+.contact-spark-one{top:17%;left:15%;font-size:24px}.contact-spark-two{right:12%;bottom:17%;font-size:30px;animation-delay:-2s}
+.contact-content{min-width:0;position:relative;z-index:2}
+.contact-side{border-left:0;border-top:1px solid #ffffff29;padding:22px 0 0;margin-top:32px}
+.contact-side>a{margin:12px 0}.contact-side .contact-asterisk{display:none}
+@keyframes contact-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+@keyframes contact-breathe{50%{opacity:.7;transform:scale(1.08)}}
+@keyframes contact-sparkle{50%{opacity:.35;transform:scale(.75)}}
+@media(max-width:980px){.contact-art{min-height:330px}}
+@media(max-width:680px){.contact-box{grid-template-columns:1fr;gap:8px}.contact-art{min-height:220px;max-height:280px;overflow:hidden}.contact-art img{width:min(105%,340px)}.contact-content{padding-top:4px}.contact-side{margin-top:28px}.contact-orbit{width:65%;height:65%}.contact-orbit-two{width:78%;height:78%}}
+@media(prefers-reduced-motion:reduce){.contact-art img,.contact-halo,.contact-spark{animation:none}}
+
+/* Keep adjacent sections connected and make WhatsApp easy to find. */
+.skills.section{padding-bottom:56px}
+.journey.section{padding-top:56px}
+.journey-layout{margin-top:50px}
+.button-whatsapp{color:#b8f4d1;border-color:#71d99966;background:#76d99b12}
+.button-whatsapp:hover{background:#76d99b25;border-color:#87e5ac}
+.button-whatsapp span{font-size:18px;line-height:1}
+.contact-side .whatsapp-number{display:flex;align-items:center;gap:6px;width:fit-content;color:#b8f4d1;font-size:13px}
+@media(max-width:680px){.skills.section{padding-bottom:42px}.journey.section{padding-top:42px}.journey-layout{margin-top:36px}}
+.award-certificate{position:relative;align-items:center;max-width:420px;transition:border-color .25s,transform .25s}
+.award-certificate:hover{border-color:#c5adff;transform:translateY(-3px)}
+.award-certificate .award-thumb{width:76px;height:106px;object-fit:cover;border-radius:5px;border:1px solid #ffffff42;filter:contrast(1.08) brightness(1.04);box-shadow:0 8px 22px #0006;flex:none}
+.award-certificate .award-view{display:inline-flex;align-items:center;gap:5px;color:#c9b5ff;font-size:9px;font-weight:700;letter-spacing:.09em;margin-top:10px}
+@media(max-width:680px){.award-certificate{max-width:100%}.award-certificate .award-thumb{width:66px;height:93px}}
+@media(prefers-reduced-motion:reduce){.award-certificate{transition:none}}
+.about-portrait-card{position:relative;display:flex;align-items:center;gap:17px;width:fit-content;max-width:100%;margin-top:35px;padding:12px 26px 12px 12px;border:1px solid #b39aff35;border-radius:18px;background:linear-gradient(120deg,#aa8aff15,#ffffff05);box-shadow:0 14px 40px #0002}
+.about-portrait-frame{width:116px;height:116px;overflow:hidden;flex:none;border-radius:12px;background:#f7f7f7;border:1px solid #ffffff30}
+.about-portrait-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.about-portrait-label span,.about-portrait-label small{display:block;font-size:9px;letter-spacing:.1em;color:#aaa4bc}
+.about-portrait-label strong{display:block;margin:8px 0 5px;color:#f3f1ff;font:600 16px Manrope,sans-serif}
+.about-portrait-label small{letter-spacing:.02em;font-size:11px}
+.about-portrait-spark{position:absolute;top:-12px;right:-9px;color:#c8b1ff;font-size:25px}
+@media(max-width:680px){.about-portrait-card{margin-top:27px}.about-portrait-frame{width:92px;height:92px}.about-portrait-label span{font-size:8px}}
